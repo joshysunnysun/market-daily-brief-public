@@ -1,0 +1,3572 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Taipei",
+  "session": "tw_close",
+  "generatedAt": "2026-12-03T14:57:56+08:00",
+  "disclaimer": "公開資料含延遲行情；候選須通過設定中的完整證據門檻，不構成投資建議。",
+  "overview": {
+    "stats": [
+      {
+        "label": "加權指數",
+        "value": "42,043.09",
+        "detail": "1日 +1.92%｜5日 +7.38%｜20日 +1.13%",
+        "direction": "positive"
+      },
+      {
+        "label": "S&P 500",
+        "value": "7,401.26",
+        "detail": "1日 -0.04%｜5日 +2.78%｜20日 -2.22%",
+        "direction": "negative"
+      },
+      {
+        "label": "合格候選",
+        "value": "0 檔",
+        "detail": "不以缺漏資料推股",
+        "direction": ""
+      }
+    ],
+    "notes": [
+      {
+        "title": "每日法人資金流目標",
+        "text": "依 TWSE／TPEx 正式資料的近 5 日三大法人合計，淨流入 3481 群創、2313 華通、2408 南亞科、2412 中華電、2317 鴻海；淨流出 1802 台玻、5871 中租-KY、2887 台新新光金、2884 玉山金、2324 仁寶。這是觀察名單，不等於買賣建議。"
+      },
+      {
+        "title": "美股觀察名單相對強弱",
+        "text": "TSLA Tesla 單日 +0.03% 最強；NVDA NVIDIA -3.16% 最弱。點選排行可查看完整證據。"
+      }
+    ],
+    "decision": "本次沒有完整通過設定證據的股票，維持觀察，不為填滿版面而推薦。"
+  },
+  "markets": {
+    "tw": {
+      "label": "台股",
+      "session": "tw_close",
+      "updatedAt": "2026-12-03T14:57:56+08:00",
+      "dataQuality": "16/16 檔有行情；正式法人完整 15 檔、融資 16 檔、借券 16 檔",
+      "stats": [
+        {
+          "label": "加權指數",
+          "value": "42,043.09",
+          "detail": "1日 +1.92%｜5日 +7.38%｜20日 +1.13%",
+          "direction": "positive"
+        },
+        {
+          "label": "追蹤股漲跌家數",
+          "value": "13 ↑ / 3 ↓",
+          "detail": "16 檔取得有效行情",
+          "direction": "positive"
+        },
+        {
+          "label": "操作候選",
+          "value": "0 檔",
+          "detail": "資料或門檻未完整通過",
+          "direction": ""
+        },
+        {
+          "label": "待催化研究目標",
+          "value": "3 檔",
+          "detail": "其他硬資料與風控條件已通過，但尚非操作候選",
+          "direction": ""
+        }
+      ],
+      "signals": [
+        {
+          "label": "每日資金流目標",
+          "value": "5 流入 / 5 流出",
+          "detail": "近 5 日三大法人淨買賣超，自動加入觀察名單",
+          "direction": "positive"
+        },
+        {
+          "label": "三大法人 3／5／10／20 日",
+          "value": "15/16 檔完整",
+          "detail": "TWSE／TPEx 正式逐日資料",
+          "direction": ""
+        },
+        {
+          "label": "融資融券",
+          "value": "16/16 檔",
+          "detail": "正式餘額截點 2026-12-02",
+          "direction": ""
+        },
+        {
+          "label": "借券",
+          "value": "16/16 檔",
+          "detail": "正式餘額截點 2026-12-03",
+          "direction": ""
+        }
+      ],
+      "rotation": [
+        {
+          "name": "2308 台達電",
+          "ticker": "2308",
+          "value": 9.777777777777775
+        },
+        {
+          "name": "2360 致茂",
+          "ticker": "2360",
+          "value": 8.000000000000007
+        },
+        {
+          "name": "6488 環球晶",
+          "ticker": "6488",
+          "value": 6.548672566371683
+        },
+        {
+          "name": "2313 華通",
+          "ticker": "2313",
+          "value": 4.2035398230088505
+        },
+        {
+          "name": "1802 台玻",
+          "ticker": "1802",
+          "value": 3.933431972981083
+        },
+        {
+          "name": "3481 群創",
+          "ticker": "3481",
+          "value": 3.9325887243973234
+        },
+        {
+          "name": "2408 南亞科",
+          "ticker": "2408",
+          "value": 3.2167832167832255
+        },
+        {
+          "name": "2890 永豐金",
+          "ticker": "2890",
+          "value": 2.6315789473684292
+        },
+        {
+          "name": "2324 仁寶",
+          "ticker": "2324",
+          "value": 2.4809145022992363
+        },
+        {
+          "name": "5871 中租-KY",
+          "ticker": "5871",
+          "value": 2.2940530899246303
+        },
+        {
+          "name": "2317 鴻海",
+          "ticker": "2317",
+          "value": 1.7857142857142794
+        },
+        {
+          "name": "2454 聯發科",
+          "ticker": "2454",
+          "value": 1.7834394904458595
+        },
+        {
+          "name": "2330 台積電",
+          "ticker": "2330",
+          "value": 0.21645021645022577
+        },
+        {
+          "name": "2884 玉山金",
+          "ticker": "2884",
+          "value": 0
+        },
+        {
+          "name": "2887 台新新光金",
+          "ticker": "2887",
+          "value": -0.14750162096494046
+        },
+        {
+          "name": "2412 中華電",
+          "ticker": "2412",
+          "value": -0.9316770186335366
+        }
+      ],
+      "notes": [
+        {
+          "title": "每日法人資金流目標",
+          "text": "依 TWSE／TPEx 正式資料的近 5 日三大法人合計，淨流入 3481 群創、2313 華通、2408 南亞科、2412 中華電、2317 鴻海；淨流出 1802 台玻、5871 中租-KY、2887 台新新光金、2884 玉山金、2324 仁寶。這是觀察名單，不等於買賣建議。"
+        },
+        {
+          "title": "台股觀察名單相對強弱",
+          "text": "2308 台達電 單日 +9.78% 最強；2412 中華電 -0.93% 最弱。點選排行可查看完整證據。"
+        },
+        {
+          "title": "候選門檻",
+          "text": "門檻由 config/screening.json 管理；必要資料缺失時不列入候選。"
+        }
+      ],
+      "decision": "有股票通過硬資料與風控門檻，但缺少已核對催化劑；列為研究目標，不升格為台股候選。",
+      "candidates": [],
+      "noCandidateReason": "config/screening.json 要求的價格、法人多週期、融資、借券、月營收與催化劑未全部通過。",
+      "researchTargets": [
+        {
+          "ticker": "3481",
+          "name": "群創",
+          "company": "每日正式法人資金流自動掃描標的",
+          "stage": "研究目標・待催化確認",
+          "score": 91,
+          "dataQuality": "價格、籌碼、財報與風控門檻均已核對；尚缺已核對日期與來源的催化劑",
+          "financialTrend": "月營收 YoY +1.41%、MoM -7.65%",
+          "catalyst": "尚無已核對來源與日期的催化劑；不得升格為操作候選",
+          "narrative": "法人資金流",
+          "metrics": [
+            {
+              "label": "20 日漲幅",
+              "value": "-2.63%",
+              "detail": "screening.json 追高門檻",
+              "direction": "negative"
+            },
+            {
+              "label": "月營收 YoY",
+              "value": "+1.41%",
+              "detail": "MOPS 正式資料",
+              "direction": "positive"
+            }
+          ],
+          "entryCondition": "先取得可追溯的公司公告、財報或事件日期與來源，再重新評估所有條件",
+          "invalidation": "任一已通過的資料條件失效，或催化劑無法核對時，移出研究目標",
+          "stopLoss": "尚未建立；研究目標不是交易訊號",
+          "positionPlan": "尚非操作候選，不建立模擬或實際部位"
+        },
+        {
+          "ticker": "2408",
+          "name": "南亞科",
+          "company": "每日正式法人資金流自動掃描標的",
+          "stage": "研究目標・待催化確認",
+          "score": 91,
+          "dataQuality": "價格、籌碼、財報與風控門檻均已核對；尚缺已核對日期與來源的催化劑",
+          "financialTrend": "月營收 YoY +487.73%、MoM +3.07%",
+          "catalyst": "尚無已核對來源與日期的催化劑；不得升格為操作候選",
+          "narrative": "法人資金流",
+          "metrics": [
+            {
+              "label": "20 日漲幅",
+              "value": "+2.50%",
+              "detail": "screening.json 追高門檻",
+              "direction": "positive"
+            },
+            {
+              "label": "月營收 YoY",
+              "value": "+487.73%",
+              "detail": "MOPS 正式資料",
+              "direction": "positive"
+            }
+          ],
+          "entryCondition": "先取得可追溯的公司公告、財報或事件日期與來源，再重新評估所有條件",
+          "invalidation": "任一已通過的資料條件失效，或催化劑無法核對時，移出研究目標",
+          "stopLoss": "尚未建立；研究目標不是交易訊號",
+          "positionPlan": "尚非操作候選，不建立模擬或實際部位"
+        },
+        {
+          "ticker": "1802",
+          "name": "台玻",
+          "company": "每日正式法人資金流自動掃描標的",
+          "stage": "研究目標・待催化確認",
+          "score": 91,
+          "dataQuality": "價格、籌碼、財報與風控門檻均已核對；尚缺已核對日期與來源的催化劑",
+          "financialTrend": "月營收 YoY +56.49%、MoM +12.04%",
+          "catalyst": "尚無已核對來源與日期的催化劑；不得升格為操作候選",
+          "narrative": "法人資金流",
+          "metrics": [
+            {
+              "label": "20 日漲幅",
+              "value": "+14.31%",
+              "detail": "screening.json 追高門檻",
+              "direction": "positive"
+            },
+            {
+              "label": "月營收 YoY",
+              "value": "+56.49%",
+              "detail": "MOPS 正式資料",
+              "direction": "positive"
+            }
+          ],
+          "entryCondition": "先取得可追溯的公司公告、財報或事件日期與來源，再重新評估所有條件",
+          "invalidation": "任一已通過的資料條件失效，或催化劑無法核對時，移出研究目標",
+          "stopLoss": "尚未建立；研究目標不是交易訊號",
+          "positionPlan": "尚非操作候選，不建立模擬或實際部位"
+        }
+      ]
+    },
+    "us": {
+      "label": "美股",
+      "session": "us_close",
+      "updatedAt": "2026-12-03T14:57:56+08:00",
+      "dataQuality": "5/5 檔有行情；財報 5/5 檔（SEC 0、Nasdaq 摘要 5），機構代理仍待可驗證來源",
+      "stats": [
+        {
+          "label": "S&P 500",
+          "value": "7,401.26",
+          "detail": "1日 -0.04%｜5日 +2.78%｜20日 -2.22%",
+          "direction": "negative"
+        },
+        {
+          "label": "Nasdaq",
+          "value": "24,689.01",
+          "detail": "1日 -0.45%｜5日 +4.03%｜20日 -2.69%",
+          "direction": "negative"
+        },
+        {
+          "label": "費城半導體",
+          "value": "9,626.8",
+          "detail": "1日 -2.59%｜5日 +8.99%｜20日 -9.18%",
+          "direction": "negative"
+        }
+      ],
+      "signals": [
+        {
+          "label": "追蹤股漲跌家數",
+          "value": "1 ↑ / 4 ↓",
+          "detail": "5 檔取得有效行情",
+          "direction": "negative"
+        },
+        {
+          "label": "Nasdaq fallback",
+          "value": "待命",
+          "detail": "Yahoo 失敗時改讀 Nasdaq 官方歷史行情",
+          "direction": ""
+        },
+        {
+          "label": "操作候選",
+          "value": "0 檔",
+          "detail": "資料或門檻未完整通過",
+          "direction": ""
+        },
+        {
+          "label": "待催化研究目標",
+          "value": "0 檔",
+          "detail": "其他硬資料與風控條件已通過，但尚非操作候選",
+          "direction": ""
+        }
+      ],
+      "rotation": [
+        {
+          "name": "TSLA Tesla",
+          "ticker": "TSLA",
+          "value": 0.030628300765589422
+        },
+        {
+          "name": "AVGO Broadcom",
+          "ticker": "AVGO",
+          "value": -0.4387761259796008
+        },
+        {
+          "name": "AMD AMD",
+          "ticker": "AMD",
+          "value": -1.2831598124639965
+        },
+        {
+          "name": "MU Micron",
+          "ticker": "MU",
+          "value": -1.6498547038274913
+        },
+        {
+          "name": "NVDA NVIDIA",
+          "ticker": "NVDA",
+          "value": -3.159505333563839
+        }
+      ],
+      "notes": [
+        {
+          "title": "美股觀察名單相對強弱",
+          "text": "TSLA Tesla 單日 +0.03% 最強；NVDA NVIDIA -3.16% 最弱。點選排行可查看完整證據。"
+        },
+        {
+          "title": "候選門檻",
+          "text": "門檻由 config/screening.json 管理；必要資料缺失時不列入候選。"
+        }
+      ],
+      "decision": "缺少可驗證的機構代理、財報或催化劑，因此不硬推美股候選。",
+      "candidates": [],
+      "noCandidateReason": "config/screening.json 要求的行情、財報、機構活動代理與催化劑未全部通過。",
+      "researchTargets": []
+    }
+  },
+  "marketStats": [
+    {
+      "label": "加權指數",
+      "value": "42,043.09",
+      "detail": "1日 +1.92%｜5日 +7.38%｜20日 +1.13%",
+      "direction": "positive"
+    },
+    {
+      "label": "S&P 500",
+      "value": "7,401.26",
+      "detail": "1日 -0.04%｜5日 +2.78%｜20日 -2.22%",
+      "direction": "negative"
+    },
+    {
+      "label": "合格候選",
+      "value": "0 檔",
+      "detail": "不以缺漏資料推股",
+      "direction": ""
+    }
+  ],
+  "rotation": [
+    {
+      "name": "2308 台達電",
+      "ticker": "2308",
+      "value": 9.777777777777775
+    },
+    {
+      "name": "2360 致茂",
+      "ticker": "2360",
+      "value": 8.000000000000007
+    },
+    {
+      "name": "6488 環球晶",
+      "ticker": "6488",
+      "value": 6.548672566371683
+    },
+    {
+      "name": "2313 華通",
+      "ticker": "2313",
+      "value": 4.2035398230088505
+    },
+    {
+      "name": "1802 台玻",
+      "ticker": "1802",
+      "value": 3.933431972981083
+    },
+    {
+      "name": "3481 群創",
+      "ticker": "3481",
+      "value": 3.9325887243973234
+    },
+    {
+      "name": "2408 南亞科",
+      "ticker": "2408",
+      "value": 3.2167832167832255
+    },
+    {
+      "name": "2890 永豐金",
+      "ticker": "2890",
+      "value": 2.6315789473684292
+    },
+    {
+      "name": "2324 仁寶",
+      "ticker": "2324",
+      "value": 2.4809145022992363
+    },
+    {
+      "name": "5871 中租-KY",
+      "ticker": "5871",
+      "value": 2.2940530899246303
+    },
+    {
+      "name": "2317 鴻海",
+      "ticker": "2317",
+      "value": 1.7857142857142794
+    },
+    {
+      "name": "2454 聯發科",
+      "ticker": "2454",
+      "value": 1.7834394904458595
+    },
+    {
+      "name": "2330 台積電",
+      "ticker": "2330",
+      "value": 0.21645021645022577
+    },
+    {
+      "name": "2884 玉山金",
+      "ticker": "2884",
+      "value": 0
+    },
+    {
+      "name": "2887 台新新光金",
+      "ticker": "2887",
+      "value": -0.14750162096494046
+    },
+    {
+      "name": "2412 中華電",
+      "ticker": "2412",
+      "value": -0.9316770186335366
+    }
+  ],
+  "notes": [
+    {
+      "title": "每日法人資金流目標",
+      "text": "依 TWSE／TPEx 正式資料的近 5 日三大法人合計，淨流入 3481 群創、2313 華通、2408 南亞科、2412 中華電、2317 鴻海；淨流出 1802 台玻、5871 中租-KY、2887 台新新光金、2884 玉山金、2324 仁寶。這是觀察名單，不等於買賣建議。"
+    },
+    {
+      "title": "美股觀察名單相對強弱",
+      "text": "TSLA Tesla 單日 +0.03% 最強；NVDA NVIDIA -3.16% 最弱。點選排行可查看完整證據。"
+    }
+  ],
+  "marketDecision": "本次沒有完整通過設定證據的股票，維持觀察，不為填滿版面而推薦。",
+  "themes": [
+    {
+      "name": "AI 半導體／先進封裝",
+      "status": "事件驅動・觀察",
+      "text": "台積電法說將重新定價資本支出與供應鏈需求；重點是官方指引而不是盤中傳聞。"
+    },
+    {
+      "name": "金融／電信／民生",
+      "status": "相對強勢・防禦",
+      "text": "風險偏好收縮下的資金暫泊區；需觀察大盤止穩後能否續強。"
+    },
+    {
+      "name": "PCB／玻纖／塑化",
+      "status": "高波動・等待驗證",
+      "text": "前一日資金熱度未能轉成續漲，追價風險仍高。"
+    },
+    {
+      "name": "記憶體",
+      "status": "景氣題材・震盪",
+      "text": "長線需求敘事仍在，短線仍受利率與風險情緒影響。"
+    }
+  ],
+  "stocks": [
+    {
+      "ticker": "2330",
+      "symbol": "2330.TW",
+      "name": "台積電",
+      "exchange": "TWSE",
+      "company": "晶圓代工與先進製程服務",
+      "themes": [
+        "AI 半導體",
+        "先進製程"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 0.21645021645022577,
+          "d5": 7.9254079254079235,
+          "d20": 3.3482142857142794
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 2315,
+        "volume": 24796753,
+        "volumeRatio": 0.5371509790626701
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": -70358,
+            "foreign": 8686834,
+            "trust": 454091
+          },
+          "5": {
+            "dealer": 1983356,
+            "foreign": -18157954,
+            "trust": 2542457
+          },
+          "10": {
+            "dealer": 13959629,
+            "foreign": -80764474,
+            "trust": 7276788
+          },
+          "20": {
+            "dealer": 40816889,
+            "foreign": -180831604,
+            "trust": 27176009
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 26407,
+        "change": -623,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 17595514,
+        "change": -2000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 586890319,
+        "momPct": 14.658949962741477,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 59.709757600700904,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 +3.35%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 26,407"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 17,595,514"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +59.71%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 +3.35%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "fail",
+            "detail": "外資近 20 日 -180,831,604 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 -2.30%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 57404.5 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +59.71%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2454",
+      "symbol": "2454.TW",
+      "name": "聯發科",
+      "exchange": "TWSE",
+      "company": "IC 設計與邊緣運算平台",
+      "themes": [
+        "IC 設計",
+        "邊緣 AI"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 1.7834394904458595,
+          "d5": 7.8272604588394135,
+          "d20": 15.46242774566473
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 3995,
+        "volume": 8879066,
+        "volumeRatio": 0.6508496377902818
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": -458610,
+            "foreign": 1516586,
+            "trust": 1588248
+          },
+          "5": {
+            "dealer": -422654,
+            "foreign": 547246,
+            "trust": 2196071
+          },
+          "10": {
+            "dealer": -14681,
+            "foreign": -8430855,
+            "trust": 3715847
+          },
+          "20": {
+            "dealer": 1517560,
+            "foreign": -22114989,
+            "trust": 9218691
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 10773,
+        "change": 226,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 8201907,
+        "change": 131000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 55025656,
+        "momPct": -0.6748093759768252,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 5.765176122338701,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 +15.46%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 10,773"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 8,201,907"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +5.77%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 +15.46%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "fail",
+            "detail": "外資近 20 日 -22,114,989 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 +2.14%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 35471.9 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +5.77%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2308",
+      "symbol": "2308.TW",
+      "name": "台達電",
+      "exchange": "TWSE",
+      "company": "電源管理、散熱與資料中心基礎設施",
+      "themes": [
+        "AI 電源",
+        "資料中心"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 9.777777777777775,
+          "d5": 10.267857142857139,
+          "d20": 9.292035398230091
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 1235,
+        "volume": 21076866,
+        "volumeRatio": 1.058956753306882
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": -102056,
+            "foreign": -408047,
+            "trust": -2553453
+          },
+          "5": {
+            "dealer": -39668,
+            "foreign": -6905608,
+            "trust": -1319056
+          },
+          "10": {
+            "dealer": -230565,
+            "foreign": -14861547,
+            "trust": 1024543
+          },
+          "20": {
+            "dealer": 3035142,
+            "foreign": -36677385,
+            "trust": -31571
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 9292,
+        "change": -202,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 11287739,
+        "change": -136000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 74666163,
+        "momPct": 14.169207827887169,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 30.11771317738272,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 +9.29%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 9,292"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 11,287,739"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +30.12%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 +9.29%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "fail",
+            "detail": "外資近 20 日 -36,677,385 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 -2.13%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 26029.9 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +30.12%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2360",
+      "symbol": "2360.TW",
+      "name": "致茂",
+      "exchange": "TWSE",
+      "company": "自動化測試與量測設備",
+      "themes": [
+        "測試設備",
+        "AI 伺服器"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 8.000000000000007,
+          "d5": 23.28767123287672,
+          "d20": 1.1235955056179803
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 1350,
+        "volume": 4754198,
+        "volumeRatio": 1.253630637625521
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": -187273,
+            "foreign": 109633,
+            "trust": 78106
+          },
+          "5": {
+            "dealer": -185569,
+            "foreign": -256339,
+            "trust": -132126
+          },
+          "10": {
+            "dealer": 31076,
+            "foreign": 937076,
+            "trust": -915378
+          },
+          "20": {
+            "dealer": 60592,
+            "foreign": 5158389,
+            "trust": -3235037
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 952,
+        "change": 89,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 1850330,
+        "change": 30000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 6254326,
+        "momPct": -8.823777239554131,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 163.2560218675471,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 +1.12%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 952"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 1,850,330"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +163.26%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 +1.12%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "pass",
+            "detail": "外資近 20 日 5,158,389 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "fail",
+            "detail": "單日 +10.31%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 6418.2 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +163.26%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2884",
+      "symbol": "2884.TW",
+      "name": "玉山金",
+      "exchange": "TWSE",
+      "company": "銀行與金融服務",
+      "themes": [
+        "金融"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "discovery": {
+        "asOf": "2026-12-02",
+        "direction": "outflow",
+        "label": "法人淨流出",
+        "netFlow1d": -3204062,
+        "netFlow": -24771930,
+        "periodDays": 5,
+        "source": "TWSE"
+      },
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 0,
+          "d5": -2.2500038146972656,
+          "d20": -18.456730235671913
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 39.099998474121094,
+        "volume": 30466340,
+        "volumeRatio": 0.6667104234722236
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": 843220,
+            "foreign": -22303206,
+            "trust": -1880200
+          },
+          "5": {
+            "dealer": 3314849,
+            "foreign": -16746579,
+            "trust": -11340200
+          },
+          "10": {
+            "dealer": 20435013,
+            "foreign": -59426401,
+            "trust": -13612556
+          },
+          "20": {
+            "dealer": 47370684,
+            "foreign": -56926431,
+            "trust": -56397780
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 11716,
+        "change": 189,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 187033774,
+        "change": 347000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 6846777,
+        "momPct": -20.305850662942596,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": -16.028227796947753,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -18.46%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 11,716"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 187,033,774"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY -16.03%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -18.46%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "fail",
+            "detail": "外資近 20 日 -56,926,431 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 +1.64%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 1191.2 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "fail",
+            "detail": "年增 -16.03%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2890",
+      "symbol": "2890.TW",
+      "name": "永豐金",
+      "exchange": "TWSE",
+      "company": "銀行、證券與金融服務",
+      "themes": [
+        "金融"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 2.6315789473684292,
+          "d5": 9.704643704585125,
+          "d20": -9.090912324388324
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 39,
+        "volume": 92003633,
+        "volumeRatio": 1.4098618167933654
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": 472030,
+            "foreign": -136840898,
+            "trust": 153401822
+          },
+          "5": {
+            "dealer": 542882,
+            "foreign": -233505241,
+            "trust": 222938822
+          },
+          "10": {
+            "dealer": 13193416,
+            "foreign": -269380682,
+            "trust": 279187972
+          },
+          "20": {
+            "dealer": 34571408,
+            "foreign": -273086362,
+            "trust": 282429301
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 3704,
+        "change": -4443,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 105083337,
+        "change": 557000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 7384993,
+        "momPct": -12.521113111551736,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 4.020534813952372,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -9.09%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 3,704"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 105,083,337"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +4.02%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -9.09%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "fail",
+            "detail": "外資近 20 日 -273,086,362 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 -54.54%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 3588.1 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +4.02%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "6488",
+      "symbol": "6488.TWO",
+      "name": "環球晶",
+      "exchange": "TPEx",
+      "company": "半導體矽晶圓製造",
+      "themes": [
+        "半導體材料"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 6.548672566371683,
+          "d5": 16.216216216216207,
+          "d20": 6.737588652482263
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 602,
+        "volume": 8352326,
+        "volumeRatio": 0.8181674955554408
+      },
+      "institutional": {
+        "asOf": null,
+        "periods": {
+          "3": null,
+          "5": null,
+          "10": null,
+          "20": null
+        },
+        "source": "TPEx",
+        "status": "insufficient"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 9174,
+        "change": 608,
+        "source": "TPEx",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-03",
+        "balance": 9587000,
+        "change": 107000,
+        "source": "TPEx",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 4764123,
+        "momPct": -7.1073338855273684,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 11.190897518901265,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 +6.74%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "missing",
+            "detail": "正式交易日資料不足 20 筆"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 9,174"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 9,587,000"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +11.19%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 +6.74%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "missing",
+            "detail": "缺少完整 20 日外資資料",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 +7.10%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 5028.1 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +11.19%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "cik": "0001045810",
+      "symbol": "NVDA",
+      "name": "NVIDIA",
+      "exchange": "Nasdaq",
+      "company": "加速運算與 AI 晶片平台",
+      "themes": [
+        "AI 半導體"
+      ],
+      "catalysts": [],
+      "market": "us",
+      "price": {
+        "asOf": "2026-12-02",
+        "currency": "USD",
+        "returns": {
+          "d1": -3.159505333563839,
+          "d5": -2.3555177932126803,
+          "d20": -26.59538466853827
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 151.72000122070312,
+        "volume": 204356000,
+        "volumeRatio": 0.5556162919695153
+      },
+      "institutional": {
+        "status": "not_applicable",
+        "detail": "美股沒有台灣三大法人同型的每日官方分類"
+      },
+      "margin": {
+        "status": "not_applicable",
+        "detail": "未使用台灣融資融券制度資料"
+      },
+      "lending": {
+        "status": "not_applicable",
+        "detail": "未使用台灣借券制度資料"
+      },
+      "financials": {
+        "asOf": "1/25/2026",
+        "detail": "SEC 端點受限，改用 Nasdaq 公開財務摘要；單位依原表",
+        "period": "季報",
+        "revenue": 215938000,
+        "source": "Nasdaq company financial summary",
+        "status": "available",
+        "url": "https://api.nasdaq.com/api/company/NVDA/financials?frequency=1",
+        "yoyPct": 65.47353579009479,
+        "fallbackReason": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json: HTTP 403; https://www.sec.gov/Archives/edgar/data/1045810/CIK0001045810.json: HTTP 403"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -26.60%"
+          },
+          {
+            "key": "financials",
+            "label": "美股財報資料",
+            "status": "pass",
+            "detail": "Nasdaq company financial summary · 1/25/2026"
+          },
+          {
+            "key": "institutionalProxy",
+            "label": "機構活動代理",
+            "status": "missing",
+            "detail": "尚未取得可驗證的 ETF 流量或公司申報資料"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -26.60%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "營收年增",
+            "status": "pass",
+            "detail": "年增 +65.47%，下限 0%",
+            "rule": true
+          },
+          {
+            "key": "minimumVolumeRatio",
+            "label": "相對成交量",
+            "status": "fail",
+            "detail": "量比 0.56，下限 1.00",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "AVGO",
+      "cik": "0001730168",
+      "symbol": "AVGO",
+      "name": "Broadcom",
+      "exchange": "Nasdaq",
+      "company": "半導體與基礎軟體",
+      "themes": [
+        "AI 網路",
+        "客製化晶片"
+      ],
+      "catalysts": [],
+      "market": "us",
+      "price": {
+        "asOf": "2026-12-02",
+        "currency": "USD",
+        "returns": {
+          "d1": -0.4387761259796008,
+          "d5": 13.046366590649772,
+          "d20": 2.4779394657985954
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 340.3599853515625,
+        "volume": 17565100,
+        "volumeRatio": 0.5379530367988102
+      },
+      "institutional": {
+        "status": "not_applicable",
+        "detail": "美股沒有台灣三大法人同型的每日官方分類"
+      },
+      "margin": {
+        "status": "not_applicable",
+        "detail": "未使用台灣融資融券制度資料"
+      },
+      "lending": {
+        "status": "not_applicable",
+        "detail": "未使用台灣借券制度資料"
+      },
+      "financials": {
+        "asOf": "11/2/2025",
+        "detail": "SEC 端點受限，改用 Nasdaq 公開財務摘要；單位依原表",
+        "period": "季報",
+        "revenue": 63887000,
+        "source": "Nasdaq company financial summary",
+        "status": "available",
+        "url": "https://api.nasdaq.com/api/company/AVGO/financials?frequency=1",
+        "yoyPct": 23.874432853763516,
+        "fallbackReason": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json: HTTP 403; https://www.sec.gov/Archives/edgar/data/1730168/CIK0001730168.json: HTTP 403"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 +2.48%"
+          },
+          {
+            "key": "financials",
+            "label": "美股財報資料",
+            "status": "pass",
+            "detail": "Nasdaq company financial summary · 11/2/2025"
+          },
+          {
+            "key": "institutionalProxy",
+            "label": "機構活動代理",
+            "status": "missing",
+            "detail": "尚未取得可驗證的 ETF 流量或公司申報資料"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 +2.48%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "營收年增",
+            "status": "pass",
+            "detail": "年增 +23.87%，下限 0%",
+            "rule": true
+          },
+          {
+            "key": "minimumVolumeRatio",
+            "label": "相對成交量",
+            "status": "fail",
+            "detail": "量比 0.54，下限 1.00",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "MU",
+      "cik": "0000723125",
+      "symbol": "MU",
+      "name": "Micron",
+      "exchange": "Nasdaq",
+      "company": "記憶體與儲存產品",
+      "themes": [
+        "HBM",
+        "記憶體"
+      ],
+      "catalysts": [],
+      "market": "us",
+      "price": {
+        "asOf": "2026-12-02",
+        "currency": "USD",
+        "returns": {
+          "d1": -1.6498547038274913,
+          "d5": 14.246024050637708,
+          "d20": -15.856621411713013
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 719.510009765625,
+        "volume": 32632700,
+        "volumeRatio": 0.8547377707045909
+      },
+      "institutional": {
+        "status": "not_applicable",
+        "detail": "美股沒有台灣三大法人同型的每日官方分類"
+      },
+      "margin": {
+        "status": "not_applicable",
+        "detail": "未使用台灣融資融券制度資料"
+      },
+      "lending": {
+        "status": "not_applicable",
+        "detail": "未使用台灣借券制度資料"
+      },
+      "financials": {
+        "asOf": "9/3/2026",
+        "detail": "SEC 端點受限，改用 Nasdaq 公開財務摘要；單位依原表",
+        "period": "季報",
+        "revenue": 133188000,
+        "source": "Nasdaq company financial summary",
+        "status": "available",
+        "url": "https://api.nasdaq.com/api/company/MU/financials?frequency=1",
+        "yoyPct": 256.3272513243084,
+        "fallbackReason": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723125.json: HTTP 403; https://www.sec.gov/Archives/edgar/data/723125/CIK0000723125.json: HTTP 403"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -15.86%"
+          },
+          {
+            "key": "financials",
+            "label": "美股財報資料",
+            "status": "pass",
+            "detail": "Nasdaq company financial summary · 9/3/2026"
+          },
+          {
+            "key": "institutionalProxy",
+            "label": "機構活動代理",
+            "status": "missing",
+            "detail": "尚未取得可驗證的 ETF 流量或公司申報資料"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -15.86%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "營收年增",
+            "status": "pass",
+            "detail": "年增 +256.33%，下限 0%",
+            "rule": true
+          },
+          {
+            "key": "minimumVolumeRatio",
+            "label": "相對成交量",
+            "status": "fail",
+            "detail": "量比 0.85，下限 1.00",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "TSLA",
+      "cik": "0001318605",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "exchange": "Nasdaq",
+      "company": "電動車、能源與自動駕駛",
+      "themes": [
+        "電動車",
+        "自動駕駛"
+      ],
+      "catalysts": [],
+      "market": "us",
+      "price": {
+        "asOf": "2026-12-02",
+        "currency": "USD",
+        "returns": {
+          "d1": 0.030628300765589422,
+          "d5": 10.374858173543377,
+          "d20": 6.5470505239374255
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 424.5899963378906,
+        "volume": 25984900,
+        "volumeRatio": 0.7300285775611642
+      },
+      "institutional": {
+        "status": "not_applicable",
+        "detail": "美股沒有台灣三大法人同型的每日官方分類"
+      },
+      "margin": {
+        "status": "not_applicable",
+        "detail": "未使用台灣融資融券制度資料"
+      },
+      "lending": {
+        "status": "not_applicable",
+        "detail": "未使用台灣借券制度資料"
+      },
+      "financials": {
+        "asOf": "12/31/2025",
+        "detail": "SEC 端點受限，改用 Nasdaq 公開財務摘要；單位依原表",
+        "period": "季報",
+        "revenue": 94827000,
+        "source": "Nasdaq company financial summary",
+        "status": "available",
+        "url": "https://api.nasdaq.com/api/company/TSLA/financials?frequency=1",
+        "yoyPct": -2.930699150373628,
+        "fallbackReason": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001318605.json: HTTP 403; https://www.sec.gov/Archives/edgar/data/1318605/CIK0001318605.json: HTTP 403"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 +6.55%"
+          },
+          {
+            "key": "financials",
+            "label": "美股財報資料",
+            "status": "pass",
+            "detail": "Nasdaq company financial summary · 12/31/2025"
+          },
+          {
+            "key": "institutionalProxy",
+            "label": "機構活動代理",
+            "status": "missing",
+            "detail": "尚未取得可驗證的 ETF 流量或公司申報資料"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 +6.55%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "營收年增",
+            "status": "fail",
+            "detail": "年增 -2.93%，下限 0%",
+            "rule": true
+          },
+          {
+            "key": "minimumVolumeRatio",
+            "label": "相對成交量",
+            "status": "fail",
+            "detail": "量比 0.73，下限 1.00",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "AMD",
+      "cik": "0000002488",
+      "symbol": "AMD",
+      "name": "AMD",
+      "exchange": "Nasdaq",
+      "company": "CPU、GPU 與資料中心運算",
+      "themes": [
+        "AI 半導體",
+        "資料中心"
+      ],
+      "catalysts": [],
+      "market": "us",
+      "price": {
+        "asOf": "2026-12-02",
+        "currency": "USD",
+        "returns": {
+          "d1": -1.2831598124639965,
+          "d5": 10.762942427173595,
+          "d20": -5.404007899631913
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 457.75,
+        "volume": 23006200,
+        "volumeRatio": 0.492415843126914
+      },
+      "institutional": {
+        "status": "not_applicable",
+        "detail": "美股沒有台灣三大法人同型的每日官方分類"
+      },
+      "margin": {
+        "status": "not_applicable",
+        "detail": "未使用台灣融資融券制度資料"
+      },
+      "lending": {
+        "status": "not_applicable",
+        "detail": "未使用台灣借券制度資料"
+      },
+      "financials": {
+        "asOf": "12/27/2025",
+        "detail": "SEC 端點受限，改用 Nasdaq 公開財務摘要；單位依原表",
+        "period": "季報",
+        "revenue": 34639000,
+        "source": "Nasdaq company financial summary",
+        "status": "available",
+        "url": "https://api.nasdaq.com/api/company/AMD/financials?frequency=1",
+        "yoyPct": 34.33779329067288,
+        "fallbackReason": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000002488.json: HTTP 403; https://www.sec.gov/Archives/edgar/data/2488/CIK0000002488.json: HTTP 403"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -5.40%"
+          },
+          {
+            "key": "financials",
+            "label": "美股財報資料",
+            "status": "pass",
+            "detail": "Nasdaq company financial summary · 12/27/2025"
+          },
+          {
+            "key": "institutionalProxy",
+            "label": "機構活動代理",
+            "status": "missing",
+            "detail": "尚未取得可驗證的 ETF 流量或公司申報資料"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -5.40%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "營收年增",
+            "status": "pass",
+            "detail": "年增 +34.34%，下限 0%",
+            "rule": true
+          },
+          {
+            "key": "minimumVolumeRatio",
+            "label": "相對成交量",
+            "status": "fail",
+            "detail": "量比 0.49，下限 1.00",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "3481",
+      "symbol": "3481.TW",
+      "name": "群創",
+      "exchange": "TWSE",
+      "company": "每日正式法人資金流自動掃描標的",
+      "themes": [
+        "法人資金流"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "discovery": {
+        "asOf": "2026-12-02",
+        "direction": "inflow",
+        "label": "法人淨流入",
+        "netFlow1d": 3160775,
+        "netFlow": 51792227,
+        "periodDays": 5,
+        "source": "TWSE"
+      },
+      "configured": false,
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 3.9325887243973234,
+          "d5": 12.804880672661412,
+          "d20": -2.631578947368418
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 37,
+        "volume": 79589511,
+        "volumeRatio": 0.5380475149150887
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": 4339697,
+            "foreign": 12670446,
+            "trust": 6111463
+          },
+          "5": {
+            "dealer": 6276511,
+            "foreign": 39383388,
+            "trust": 6132328
+          },
+          "10": {
+            "dealer": 2923707,
+            "foreign": 49947940,
+            "trust": 5680453
+          },
+          "20": {
+            "dealer": -5650246,
+            "foreign": 59673155,
+            "trust": -2823624
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 219373,
+        "change": 315,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 779174000,
+        "change": 1377000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 18464895,
+        "momPct": -7.650558328444095,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 1.4143942033146906,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -2.63%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 219,373"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 779,174,000"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +1.41%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -2.63%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "pass",
+            "detail": "外資近 20 日 59,673,155 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 +0.14%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 2944.8 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +1.41%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2313",
+      "symbol": "2313.TW",
+      "name": "華通",
+      "exchange": "TWSE",
+      "company": "每日正式法人資金流自動掃描標的",
+      "themes": [
+        "法人資金流"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "discovery": {
+        "asOf": "2026-12-02",
+        "direction": "inflow",
+        "label": "法人淨流入",
+        "netFlow1d": 18124967,
+        "netFlow": 39201009,
+        "periodDays": 5,
+        "source": "TWSE"
+      },
+      "configured": false,
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 4.2035398230088505,
+          "d5": 40.178571428571416,
+          "d20": 42.29607250755287
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 235.5,
+        "volume": 84258746,
+        "volumeRatio": 2.2289883462953495
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": 482707,
+            "foreign": 9935400,
+            "trust": 18872886
+          },
+          "5": {
+            "dealer": -435386,
+            "foreign": 25755509,
+            "trust": 13880886
+          },
+          "10": {
+            "dealer": -1066762,
+            "foreign": 20376825,
+            "trust": 13641686
+          },
+          "20": {
+            "dealer": -1893225,
+            "foreign": 11229971,
+            "trust": 13474006
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 29528,
+        "change": 460,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 79846646,
+        "change": 681000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 8782936,
+        "momPct": 1.9211871821829838,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 24.738637062458253,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 +42.30%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 29,528"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 79,846,646"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +24.74%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "fail",
+            "detail": "20 日 +42.30%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "pass",
+            "detail": "外資近 20 日 11,229,971 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 +1.58%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 19842.9 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +24.74%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2408",
+      "symbol": "2408.TW",
+      "name": "南亞科",
+      "exchange": "TWSE",
+      "company": "每日正式法人資金流自動掃描標的",
+      "themes": [
+        "法人資金流"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "discovery": {
+        "asOf": "2026-12-02",
+        "direction": "inflow",
+        "label": "法人淨流入",
+        "netFlow1d": -706923,
+        "netFlow": 33790823,
+        "periodDays": 5,
+        "source": "TWSE"
+      },
+      "configured": false,
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 3.2167832167832255,
+          "d5": 20.58823529411764,
+          "d20": 2.499999999999991
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 369,
+        "volume": 36585567,
+        "volumeRatio": 0.7541443990826856
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": -1305877,
+            "foreign": 23627207,
+            "trust": -2750384
+          },
+          "5": {
+            "dealer": -413064,
+            "foreign": 35261310,
+            "trust": -1057423
+          },
+          "10": {
+            "dealer": 610997,
+            "foreign": 44742245,
+            "trust": -8433982
+          },
+          "20": {
+            "dealer": 651597,
+            "foreign": 34194112,
+            "trust": -21630516
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 36649,
+        "change": -722,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 93142866,
+        "change": -414000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 46476051,
+        "momPct": 3.071476051509867,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 487.72943534104417,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 +2.50%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 36,649"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 93,142,866"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +487.73%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 +2.50%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "pass",
+            "detail": "外資近 20 日 34,194,112 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 -1.93%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 13500.1 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +487.73%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2412",
+      "symbol": "2412.TW",
+      "name": "中華電",
+      "exchange": "TWSE",
+      "company": "每日正式法人資金流自動掃描標的",
+      "themes": [
+        "法人資金流"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "discovery": {
+        "asOf": "2026-12-02",
+        "direction": "inflow",
+        "label": "法人淨流入",
+        "netFlow1d": 11331444,
+        "netFlow": 32036791,
+        "periodDays": 5,
+        "source": "TWSE"
+      },
+      "configured": false,
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": -0.9316770186335366,
+          "d5": -4.20420420420421,
+          "d20": -1.2383900928792602
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 159.5,
+        "volume": 19086266,
+        "volumeRatio": 0.624790116075963
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": 558674,
+            "foreign": 2641242,
+            "trust": 22270314
+          },
+          "5": {
+            "dealer": 2498745,
+            "foreign": -36171268,
+            "trust": 65709314
+          },
+          "10": {
+            "dealer": 4259264,
+            "foreign": -54245860,
+            "trust": 114583791
+          },
+          "20": {
+            "dealer": 8338913,
+            "foreign": -38040503,
+            "trust": 116529244
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 1095,
+        "change": -60,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 36555729,
+        "change": 67000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 23747731,
+        "momPct": -2.668486700785817,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 13.447801238423756,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -1.24%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 1,095"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 36,555,729"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +13.45%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -1.24%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "fail",
+            "detail": "外資近 20 日 -38,040,503 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 -5.19%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 3044.3 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +13.45%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2317",
+      "symbol": "2317.TW",
+      "name": "鴻海",
+      "exchange": "TWSE",
+      "company": "每日正式法人資金流自動掃描標的",
+      "themes": [
+        "法人資金流"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "discovery": {
+        "asOf": "2026-12-02",
+        "direction": "inflow",
+        "label": "法人淨流入",
+        "netFlow1d": 371919,
+        "netFlow": 31988933,
+        "periodDays": 5,
+        "source": "TWSE"
+      },
+      "configured": false,
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 1.7857142857142794,
+          "d5": 5.311778290993074,
+          "d20": -2.9787234042553234
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 228,
+        "volume": 25554714,
+        "volumeRatio": 0.5072415471185231
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": -856001,
+            "foreign": 10112837,
+            "trust": -1119432
+          },
+          "5": {
+            "dealer": 1076814,
+            "foreign": 31019733,
+            "trust": -107614
+          },
+          "10": {
+            "dealer": 6617329,
+            "foreign": -17359636,
+            "trust": 2919891
+          },
+          "20": {
+            "dealer": 18870272,
+            "foreign": -30929325,
+            "trust": 3257338
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 46372,
+        "change": -354,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 92603750,
+        "change": -6278000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 1305319612,
+        "momPct": 12.660294264733395,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 45.730399518079835,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -2.98%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 46,372"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 92,603,750"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +45.73%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -2.98%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "fail",
+            "detail": "外資近 20 日 -30,929,325 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 -0.76%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 5826.5 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +45.73%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "1802",
+      "symbol": "1802.TW",
+      "name": "台玻",
+      "exchange": "TWSE",
+      "company": "每日正式法人資金流自動掃描標的",
+      "themes": [
+        "法人資金流"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "discovery": {
+        "asOf": "2026-12-02",
+        "direction": "outflow",
+        "label": "法人淨流出",
+        "netFlow1d": -4473092,
+        "netFlow": -46102586,
+        "periodDays": 5,
+        "source": "TWSE"
+      },
+      "configured": false,
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 3.933431972981083,
+          "d5": 15.075370301987912,
+          "d20": 14.309482017415087
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 68.69999694824219,
+        "volume": 248732866,
+        "volumeRatio": 1.1703286226321088
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": 369061,
+            "foreign": 49911938,
+            "trust": 177000
+          },
+          "5": {
+            "dealer": 2708316,
+            "foreign": -34546902,
+            "trust": -14264000
+          },
+          "10": {
+            "dealer": 3812523,
+            "foreign": -87635001,
+            "trust": -17023000
+          },
+          "20": {
+            "dealer": 13419440,
+            "foreign": 58297238,
+            "trust": 2724000
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 55336,
+        "change": -4198,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 48488000,
+        "change": 1420000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 5566018,
+        "momPct": 12.041842238913258,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 56.48543728626003,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 +14.31%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 55,336"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 48,488,000"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +56.49%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 +14.31%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "pass",
+            "detail": "外資近 20 日 58,297,238 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 -7.05%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 17087.9 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +56.49%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "5871",
+      "symbol": "5871.TW",
+      "name": "中租-KY",
+      "exchange": "TWSE",
+      "company": "每日正式法人資金流自動掃描標的",
+      "themes": [
+        "法人資金流"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "discovery": {
+        "asOf": "2026-12-02",
+        "direction": "outflow",
+        "label": "法人淨流出",
+        "netFlow1d": -9793747,
+        "netFlow": -34100628,
+        "periodDays": 5,
+        "source": "TWSE"
+      },
+      "configured": false,
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 2.2940530899246303,
+          "d5": -2.871288639484071,
+          "d20": -6.124403374046805
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 98.0999984741211,
+        "volume": 13140382,
+        "volumeRatio": 0.5254126157442046
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": 151423,
+            "foreign": 9429296,
+            "trust": -40864251
+          },
+          "5": {
+            "dealer": -114904,
+            "foreign": 28153527,
+            "trust": -62139251
+          },
+          "10": {
+            "dealer": -65537,
+            "foreign": 61642022,
+            "trust": -84606654
+          },
+          "20": {
+            "dealer": 152534,
+            "foreign": 40211965,
+            "trust": -81902486
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 13783,
+        "change": 3347,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 78107216,
+        "change": -41567744,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 8385702,
+        "momPct": 2.36177739367351,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 3.615130125878446,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -6.12%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 13,783"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 78,107,216"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +3.62%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -6.12%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "pass",
+            "detail": "外資近 20 日 40,211,965 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "fail",
+            "detail": "單日 +32.07%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 1289.1 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +3.62%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2887",
+      "symbol": "2887.TW",
+      "name": "台新新光金",
+      "exchange": "TWSE",
+      "company": "每日正式法人資金流自動掃描標的",
+      "themes": [
+        "法人資金流"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "discovery": {
+        "asOf": "2026-12-02",
+        "direction": "outflow",
+        "label": "法人淨流出",
+        "netFlow1d": -9223726,
+        "netFlow": -28416311,
+        "periodDays": 5,
+        "source": "TWSE"
+      },
+      "configured": false,
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": -0.14750162096494046,
+          "d5": -4.107650975292754,
+          "d20": -15.586035505795582
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 33.849998474121094,
+        "volume": 66230444,
+        "volumeRatio": 0.7817480257335608
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": 3465276,
+            "foreign": -3064398,
+            "trust": -34588936
+          },
+          "5": {
+            "dealer": 5836544,
+            "foreign": 34341081,
+            "trust": -68593936
+          },
+          "10": {
+            "dealer": 33332555,
+            "foreign": 39917882,
+            "trust": -82550841
+          },
+          "20": {
+            "dealer": 68766592,
+            "foreign": 88496039,
+            "trust": -157482467
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 35551,
+        "change": 263,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 490191640,
+        "change": -8198000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 15084492,
+        "momPct": 10.751876751366622,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": -56.118001025450816,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -15.59%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 35,551"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 490,191,640"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY -56.12%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -15.59%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "pass",
+            "detail": "外資近 20 日 88,496,039 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 +0.75%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 2241.9 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "fail",
+            "detail": "年增 -56.12%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    },
+    {
+      "ticker": "2324",
+      "symbol": "2324.TW",
+      "name": "仁寶",
+      "exchange": "TWSE",
+      "company": "每日正式法人資金流自動掃描標的",
+      "themes": [
+        "法人資金流"
+      ],
+      "catalysts": [],
+      "market": "tw",
+      "discovery": {
+        "asOf": "2026-12-02",
+        "direction": "outflow",
+        "label": "法人淨流出",
+        "netFlow1d": -9202730,
+        "netFlow": -22023721,
+        "periodDays": 5,
+        "source": "TWSE"
+      },
+      "configured": false,
+      "price": {
+        "asOf": "2026-12-03",
+        "currency": "TWD",
+        "returns": {
+          "d1": 2.4809145022992363,
+          "d5": 1.1299478456873624,
+          "d20": -17.25731972205493
+        },
+        "source": "Yahoo Finance",
+        "status": "available",
+        "value": 26.850000381469727,
+        "volume": 38881145,
+        "volumeRatio": 1.0384987860913006
+      },
+      "institutional": {
+        "asOf": "2026-12-02",
+        "periods": {
+          "3": {
+            "dealer": 98554,
+            "foreign": -30723834,
+            "trust": -1301947
+          },
+          "5": {
+            "dealer": -181081,
+            "foreign": -20589693,
+            "trust": -1252947
+          },
+          "10": {
+            "dealer": 2929903,
+            "foreign": -75189458,
+            "trust": -1213190
+          },
+          "20": {
+            "dealer": 4885868,
+            "foreign": -167510352,
+            "trust": -3062348
+          }
+        },
+        "source": "TWSE",
+        "status": "available"
+      },
+      "margin": {
+        "asOf": "2026-12-02",
+        "balance": 47729,
+        "change": -211,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "lending": {
+        "asOf": "2026-12-02",
+        "balance": 93512551,
+        "change": 387000,
+        "source": "TWSE",
+        "status": "available"
+      },
+      "financials": {
+        "asOf": "11510",
+        "monthlyRevenue": 87151423,
+        "momPct": -7.711927150732066,
+        "source": "MOPS monthly revenue open data",
+        "yoyPct": 40.748869953607574,
+        "status": "available"
+      },
+      "screening": {
+        "checks": [
+          {
+            "key": "price",
+            "label": "價格資料",
+            "status": "pass",
+            "detail": "Yahoo Finance，20 日 -17.26%"
+          },
+          {
+            "key": "institutionalPeriods",
+            "label": "法人 3／5／10／20 日",
+            "status": "pass",
+            "detail": "正式逐日資料已完整累積"
+          },
+          {
+            "key": "margin",
+            "label": "融資資料",
+            "status": "pass",
+            "detail": "餘額 47,729"
+          },
+          {
+            "key": "lending",
+            "label": "借券資料",
+            "status": "pass",
+            "detail": "餘額 93,512,551"
+          },
+          {
+            "key": "monthlyRevenue",
+            "label": "MOPS 月營收",
+            "status": "pass",
+            "detail": "YoY +40.75%"
+          },
+          {
+            "key": "catalyst",
+            "label": "催化劑",
+            "status": "missing",
+            "detail": "沒有已核對日期與來源的催化劑"
+          },
+          {
+            "key": "maximum20DayReturnPct",
+            "label": "避免追高",
+            "status": "pass",
+            "detail": "20 日 -17.26%，上限 18%",
+            "rule": true
+          },
+          {
+            "key": "minimumForeignNetBuy20Day",
+            "label": "外資 20 日淨買超",
+            "status": "fail",
+            "detail": "外資近 20 日 -167,510,352 股，下限 1 股",
+            "rule": true
+          },
+          {
+            "key": "maximumMarginBalanceChangePct",
+            "label": "融資餘額變化",
+            "status": "pass",
+            "detail": "單日 -0.44%，上限 8%",
+            "rule": true
+          },
+          {
+            "key": "minimumDailyTurnoverTwd",
+            "label": "成交流動性",
+            "status": "pass",
+            "detail": "當日約 1044.0 百萬元，下限 20.0 百萬元",
+            "rule": true
+          },
+          {
+            "key": "minimumRevenueYoYPct",
+            "label": "月營收年增",
+            "status": "pass",
+            "detail": "年增 +40.75%，下限 0%",
+            "rule": true
+          }
+        ],
+        "eligible": false,
+        "reason": "必要資料或門檻未全部通過，不列入候選"
+      }
+    }
+  ],
+  "sources": [
+    {
+      "label": "Yahoo Finance 延遲行情",
+      "url": "https://finance.yahoo.com/markets/"
+    },
+    {
+      "label": "TWSE 正式資料",
+      "url": "https://www.twse.com.tw/"
+    },
+    {
+      "label": "TPEx 正式資料",
+      "url": "https://www.tpex.org.tw/"
+    },
+    {
+      "label": "MOPS 公開資訊",
+      "url": "https://mops.twse.com.tw/"
+    },
+    {
+      "label": "Nasdaq fallback",
+      "url": "https://www.nasdaq.com/market-activity"
+    },
+    {
+      "label": "SEC 公司申報",
+      "url": "https://data.sec.gov/"
+    }
+  ]
+}
